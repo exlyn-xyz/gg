@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Portfolio Overview — Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Northstar demo dashboard home">
+        <span class="brand-mark">N</span><span>northstar<span class="brand-muted">.capital</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-item active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-item" href="#portfolio"><span>◫</span> Portfolio</a>
+        <a class="nav-item" href="#withdrawals"><span>↗</span> Withdrawals</a>
+        <a class="nav-item" href="#activity"><span>◷</span> Activity</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon">?</span><div><b>Need a hand?</b><small>Visit help center</small></div></div>
+        <div class="profile"><div class="avatar">U</div><div><b>Demo User</b><small>Personal account</small></div><span class="dots">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <div><div class="eyebrow">INVESTMENT ACCOUNT</div><h1>Portfolio overview</h1></div>
+        <div class="topbar-right"><span class="market-status"><i></i> Market snapshot</span><span class="date-label" id="todayLabel"></span></div>
+      </header>
+
+      <div class="demo-notice"><span class="notice-icon">i</span><span><b>DEMO PREVIEW</b> — Illustrative portfolio figures and withdrawal statuses only. Not connected to ABC Bank or a real brokerage account.</span></div>
+
+      <section class="hero-grid">
+        <article class="panel balance-panel">
+          <div class="panel-top"><span class="muted">TOTAL PORTFOLIO VALUE</span><span class="pill positive">↗ 32.0%</span></div>
+          <div class="balance" id="portfolioValue">৳9,900.00</div>
+          <div class="balance-sub">৳7,500.00 starting fund <span class="dot-sep">·</span> <span class="green">+৳2,400.00</span> growth</div>
+          <div class="chart-wrap">
+            <div class="chart-labels"><span>Portfolio performance</span><span class="green">+32.0% overall</span></div>
+            <svg class="chart" viewBox="0 0 720 190" preserveAspectRatio="none" role="img" aria-label="Illustrative upward portfolio performance chart">
+              <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#38d39f" stop-opacity=".25"/><stop offset="1" stop-color="#38d39f" stop-opacity="0"/></linearGradient></defs>
+              <path class="chart-area" d="M0 155 C45 148 55 133 95 140 S150 118 190 126 S245 102 285 112 S345 90 385 100 S445 68 485 80 S535 57 575 67 S640 35 720 20 L720 190 L0 190Z"/>
+              <path class="chart-line" d="M0 155 C45 148 55 133 95 140 S150 118 190 126 S245 102 285 112 S345 90 385 100 S445 68 485 80 S535 57 575 67 S640 35 720 20"/>
+              <line x1="0" y1="180" x2="720" y2="180" class="chart-base"/>
+            </svg>
+            <div class="chart-axis"><span>INITIAL</span><span>NOW</span></div>
+          </div>
+          <div class="balance-footer"><span>Starting fund <b>৳7,500.00</b></span><span>Current value <b>৳9,900.00</b></span></div>
+        </article>
+
+        <article class="panel allocation-panel" id="portfolio">
+          <div class="panel-heading"><div><span class="muted">ASSET SUMMARY</span><h2>Fund breakdown</h2></div><span class="round-icon">◒</span></div>
+          <div class="donut-wrap"><div class="donut"><div class="donut-center"><b>32%</b><small>growth</small></div></div></div>
+          <div class="legend-row"><span><i class="legend-dot original"></i>Starting fund</span><b>৳7,500</b></div>
+          <div class="legend-row"><span><i class="legend-dot growth"></i>Increase</span><b class="green">+৳2,400</b></div>
+          <div class="allocation-note">Illustrative return: <b>32.0%</b> on the starting fund.</div>
+        </article>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>STARTING FUND</span><span class="stat-icon">৳</span></div><strong>৳7,500.00</strong><small>Original amount shared</small></article>
+        <article class="stat-card"><div class="stat-top"><span>PORTFOLIO GROWTH</span><span class="stat-icon green-icon">↗</span></div><strong class="green">+৳2,400.00</strong><small>32% illustrative increase</small></article>
+        <article class="stat-card"><div class="stat-top"><span>SCHEDULED RELEASE</span><span class="stat-icon">⇧</span></div><strong>৳7,500.00</strong><small>Two planned release amounts</small></article>
+        <article class="stat-card"><div class="stat-top"><span>USD EQUIVALENT</span><span class="stat-icon">$</span></div><strong id="usdValue">$78.87</strong><small id="fxCaption">At ৳125.52 per USD</small></article>
+      </section>
+
+      <section class="panel withdrawals-panel" id="withdrawals">
+        <div class="section-heading"><div><span class="muted">PAYOUT SCHEDULE</span><h2>Withdrawal timeline</h2><p>Planned releases followed by bank transfer processing.</p></div><span class="status-chip"><i></i> Processing · demo</span></div>
+        <div class="bank-strip"><div class="bank-logo">ABC</div><div class="bank-copy"><b>ABC Bank</b><small>Selected destination · Demo display only</small></div><div class="bank-meta"><span>Estimated bank processing</span><b>1–3 business days</b></div></div>
+        <div class="release-list">
+          <div class="release-item">
+            <div class="release-marker"><span>1</span></div>
+            <div class="release-main"><div class="release-title"><b>First release</b><span class="release-tag">Scheduled</span></div><div class="release-desc" id="releaseDate1">12 days from today</div><div class="progress-track"><span style="width:0%"></span></div></div>
+            <div class="release-amount"><b>৳3,000.00</b><small id="releaseUsd1">≈ $23.90</small></div>
+          </div>
+          <div class="release-item">
+            <div class="release-marker"><span>2</span></div>
+            <div class="release-main"><div class="release-title"><b>Second release</b><span class="release-tag">Scheduled</span></div><div class="release-desc" id="releaseDate2">18 days from today</div><div class="progress-track"><span style="width:0%"></span></div></div>
+            <div class="release-amount"><b>৳4,500.00</b><small id="releaseUsd2">≈ $35.85</small></div>
+          </div>
+        </div>
+        <div class="withdrawal-foot"><span>Total planned withdrawal</span><b>৳7,500.00</b></div>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel fx-panel"><div class="panel-heading"><div><span class="muted">CURRENCY REFERENCE</span><h2>USD / BDT rate</h2></div><span class="fx-flag">৳ / $</span></div><div class="fx-rate"><strong>৳<span id="fxRate">125.52</span></strong><span class="pill neutral">Reference rate</span></div><p>1 USD converted to Bangladeshi Taka. Bank and payment-provider rates may differ.</p><label for="amountInput">Quick converter</label><div class="converter"><input id="amountInput" type="number" min="0" step="any" value="9900"><span>BDT</span><b id="convertedAmount">$78.87 USD</b></div><small class="fx-source">Reference: Bangladesh Bank weighted-average rate, 30 Dec 2026.</small></article>
+        <article class="panel activity-panel" id="activity"><div class="panel-heading"><div><span class="muted">RECENT UPDATES</span><h2>Account activity</h2></div><a href="#withdrawals" class="text-link">View schedule ↗</a></div><div class="activity-row"><span class="activity-symbol green-bg">↗</span><div><b>Portfolio value updated</b><small>Illustrative 32% increase applied</small></div><time>Today</time></div><div class="activity-row"><span class="activity-symbol blue-bg">⇧</span><div><b>Withdrawal plan created</b><small>৳3,000 + ৳4,500 scheduled</small></div><time>Today</time></div><div class="activity-row"><span class="activity-symbol purple-bg">৳</span><div><b>Destination bank selected</b><small>ABC Bank · demo only</small></div><time>Today</time></div></article>
+      </section>
+      <footer>Northstar Capital is a fictional demo interface. No funds are held, invested, or transferred by this website. <span>© <span id="year"></span> Northstar · Demo</span></footer>
+    </main>
+  </div>
+</body>
+</html>
